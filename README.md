@@ -1,4 +1,4 @@
-README - ImageMosaicking_armftn
+README - ImageMosaickingProject_armftn
 -----------------
 
 This Computer Vision project builds a panoramic mosaic from several overlapping photos of the same scene (Cancale harbour). Interest points are detected with a home-made Harris detector, matched between images with ZNCC correlation, and used to estimate the homography linking each pair of views. The images are then warped into a common frame and blended into a single panorama, in grayscale and in color, with 2 and then 3 images.
